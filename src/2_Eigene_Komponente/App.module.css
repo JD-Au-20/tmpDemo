@@ -2,3 +2,10 @@
   display: flex;
   gap: 20px;
 }
+
+.stylesbutton {
+  border: 2px solid rgb(15, 88, 236);
+  borderstyleq: solid;
+  padding: 10px; 
+  margin: 10px;
+}

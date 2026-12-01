@@ -1,10 +1,10 @@
 import styles from './App.module.css'
-import TaskItem from './Praxisaufgabe'
+import ButtonZahl from './Button_Zahl'
 
 export default function App() {
   return (
     <div className={styles['card-container']}>
-      <TaskItem title="Praxisaufgabe erledigen" />
+      <ButtonZahl text="Zählchen" />
     </div>
   )
 }
